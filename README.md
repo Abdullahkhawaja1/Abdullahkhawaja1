@@ -1,4 +1,4 @@
-<!-- Edit the 3 social links in the About section when ready. -->
+<!-- Profile README for Abdullahkhawaja1 -->
 
 <a href="https://github.com/Abdullahkhawaja1">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7F7FD5,50:86A8E7,100:91EAE4&height=200&section=header&text=Abdullah%20Khawaja&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Student%20-%20Builder%20-%20Entrepreneur&descAlignY=60&descAlign=50" alt="header" />
@@ -15,6 +15,13 @@
   <a href="https://github.com/Abdullahkhawaja1?tab=followers">
     <img src="https://img.shields.io/github/followers/Abdullahkhawaja1?label=Followers&style=social" alt="followers" />
   </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/abdallahkhawaja">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/abdallahkhawaja1/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
 </div>
 
 <br/>
@@ -29,7 +36,7 @@
 - ⚡ &nbsp;I build at the intersection of **AI, hardware & blockchain**, and love shipping fast at hackathons
 - 🌍 &nbsp;🇵🇰 Pakistani, raised in Amman 🇯🇴, now based in Berlin 🇩🇪
 - 🗣️ &nbsp;I speak **Arabic, English, Urdu, Hindi & Pashto**
-- 📫 &nbsp;Connect: [LinkedIn](#) • [X](#) • [Email](#)
+- 📫 &nbsp;Connect on [LinkedIn](https://www.linkedin.com/in/abdallahkhawaja) & [Instagram](https://www.instagram.com/abdallahkhawaja1/)
 - 🎯 &nbsp;Fun fact: I built my first 3D-printed prosthetic arm in Grade 10
 
 <br/>
